@@ -1,0 +1,46 @@
+{
+  "conditions": "Same Windows workstation, separate directory with only the copied project and check scripts. Blender 4.5.18 LTS, factory startup, auto-execution disabled. EEVEE 16 samples, AgX. This is not a separate computer test.",
+  "resolution": [
+    1280,
+    720
+  ],
+  "comparison": "Compare every decoded 16-bit RGB sample and its high byte. Report counts of pixels with one or more channels changed and the maximum channel error, not a promise of bit-exact GPU determinism.",
+  "results": [
+    {
+      "frame": 54,
+      "shot": 1,
+      "original": "b9ed72c1079e8c38e4ed3c56e3eb5742ca6aa6bb470666a47d59c518c05b48f0",
+      "rerender": "665e840ef5a388e0c73c8b8e8378f07d6f728a7fc2126c4100586f4afe233dd2",
+      "same_bytes": false,
+      "different_pixels_rgb16": 36,
+      "peak_rgb16": 264,
+      "mean_abs_channel_error_16bit": 0.0008543113425925926,
+      "different_pixels_top_byte": 5,
+      "peak_top_byte": 1
+    },
+    {
+      "frame": 345,
+      "shot": 3,
+      "original": "106d964a58c4dc1587cc867a7b3740b64ff6203b3a9bf0e022005f3bdba2a6b6",
+      "rerender": "025a26ddaf23967a3fa69bc53268f9f88fbd3c4f34de158a7dde7508a120c9f8",
+      "same_bytes": false,
+      "different_pixels_rgb16": 16,
+      "peak_rgb16": 14,
+      "mean_abs_channel_error_16bit": 5.967881944444444e-05,
+      "different_pixels_top_byte": 0,
+      "peak_top_byte": 0
+    },
+    {
+      "frame": 576,
+      "shot": 4,
+      "original": "55bcee2364b0dd2bb992a4d04ae520ad3d671190b76e906c56a783afd9bb7c2a",
+      "rerender": "ba4931c14a88c655fcab8c52e8dfea27d131776ea099d2646d45cee89844d462",
+      "same_bytes": false,
+      "different_pixels_rgb16": 10,
+      "peak_rgb16": 12,
+      "mean_abs_channel_error_16bit": 3.616898148148148e-05,
+      "different_pixels_top_byte": 0,
+      "peak_top_byte": 0
+    }
+  ]
+}

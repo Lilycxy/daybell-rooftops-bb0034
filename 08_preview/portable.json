@@ -1,0 +1,77 @@
+{
+  "sha256": "07b21e4ae676638466004329130c06a2fff4cabd74d9fbf78deb9ab4b7842426",
+  "inventory": {
+    "cameras": [
+      [
+        1,
+        "SH01 | THE HUSH",
+        "CAM | SH01 THE HUSH"
+      ],
+      [
+        109,
+        "SH02 | MIND THE STEP",
+        "CAM | SH02 MIND THE STEP"
+      ],
+      [
+        219,
+        "SH03 | OVER THE CREST",
+        "CAM | SH03 OVER THE CREST"
+      ],
+      [
+        426,
+        "SH04 | ONE LITTLE NOTE",
+        "CAM | SH04 ONE LITTLE NOTE"
+      ]
+    ],
+    "data_files": [],
+    "collections": [
+      "00 | Rigs",
+      "01 | Cinder",
+      "02 | Pine",
+      "03 | Litter",
+      "04 | Bronze",
+      "05 | Roof",
+      "06 | Market",
+      "07 | Tiles",
+      "08 | Watch",
+      "09 | Birds",
+      "10 | Wind",
+      "11 | Cameras",
+      "12 | Light",
+      "13 | Checks",
+      "14 | Horizon"
+    ],
+    "engine": "BLENDER_EEVEE_NEXT",
+    "render_samples": 16,
+    "compression": 22,
+    "color": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": -0.6499999761581421,
+    "gamma": 1.0,
+    "shaders": 80,
+    "libraries": 0,
+    "file_cache": 0,
+    "armatures": [
+      "Cinder | joints",
+      "Pine | joints"
+    ],
+    "scripts": 0,
+    "rigidbody": false
+  },
+  "source_bytes": 51126342,
+  "software": "4.5.18 LTS",
+  "test": "Same machine, independent directory with copied source. Factory startup, script auto-execution disabled. All action report fields matched checks.json. No second workstation or different GPU was used.",
+  "action_report_duplicated": true,
+  "markers_verified": 576,
+  "planted_ankles": 1730,
+  "hand_comparisons": 1936,
+  "sound": "Rebuilt in another directory on the same workstation using the delivered mixer. Four stereo stems, mix and cue list matched byte for byte.",
+  "repeated_audio": {
+    "Air.wav": "7e5ef6b30e4410b1a4377db8a30f1e087c0a5cca9da18f3042ec39d34f0c8365",
+    "Bell.wav": "a2fa6caa47a42f4e28b66fbfb3020098603ee99fb64ac80941f522e3e46051d1",
+    "cues.json": "3b945c09044104f5da33653c5ee8d4eaffa4d2a26bc394c6d28dc7c348b2e42a",
+    "Mix.wav": "96685ecb5a68d9f0fe3d79e96aa5c790d3d1febcb8a1f8a06fd942a76aea62a2",
+    "Steps.wav": "c2a7db430233d9b079e1520ab0249b26e8a74364af80b41dc38270c91e5eaef8",
+    "Timber.wav": "6a355b109b2d7eb7fa8849d5552f037e9c8e5a2832645736bf1809cda4f9d3b8"
+  }
+}

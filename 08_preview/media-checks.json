@@ -1,0 +1,301 @@
+{
+  "format": "Daybell | encoded media checks | 1.0",
+  "encoded": "FFmpeg, H.264, AAC 48 kHz stereo",
+  "exports": [
+    {
+      "path": "07_output/Daybell.mp4",
+      "start": 1,
+      "end": 576,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "frames": 576,
+      "distinct": 576,
+      "fps": 24,
+      "seconds": 24.0,
+      "decoded_samples_per_channel": 1152000,
+      "source_samples": 1152000,
+      "sha256": "85c132e126906030ebc414e95da559732787134659716e34ae2cbf89d58af253",
+      "audio_correlation_LR": [
+        0.9979433,
+        0.9979535
+      ],
+      "peak_dBFS": -2.77
+    },
+    {
+      "path": "08_preview/Daybell-trial.mp4",
+      "start": 219,
+      "end": 425,
+      "dimensions": [
+        1280,
+        720
+      ],
+      "frames": 207,
+      "distinct": 207,
+      "fps": 24,
+      "seconds": 8.625,
+      "decoded_samples_per_channel": 414000,
+      "source_samples": 414000,
+      "sha256": "ad5c2487714e9da628828b6bb7acac3b9f6bfd3d0766424adeabd370c10abb39",
+      "audio_correlation_LR": [
+        0.9974469,
+        0.9975607
+      ],
+      "peak_dBFS": -2.63
+    },
+    {
+      "path": "08_preview/proxies/SH01.mp4",
+      "start": 1,
+      "end": 108,
+      "dimensions": [
+        640,
+        360
+      ],
+      "frames": 108,
+      "distinct": 108,
+      "fps": 24,
+      "seconds": 4.5,
+      "decoded_samples_per_channel": 216000,
+      "source_samples": 216000,
+      "sha256": "a9bcd31802d06ec16e6cfbf74b578f92782a21c7fc67ed6ed0e3cc2dfa79d4cc",
+      "audio_correlation_LR": [
+        0.9634677,
+        0.9526588
+      ],
+      "peak_dBFS": -1.59
+    },
+    {
+      "path": "08_preview/proxies/SH02.mp4",
+      "start": 109,
+      "end": 218,
+      "dimensions": [
+        640,
+        360
+      ],
+      "frames": 110,
+      "distinct": 110,
+      "fps": 24,
+      "seconds": 4.583333333333333,
+      "decoded_samples_per_channel": 220000,
+      "source_samples": 220000,
+      "sha256": "fb46f2ee40d27fcf25e5aaa339c22c5273de5cc56c273dbd3b04a879c99d43bb",
+      "audio_correlation_LR": [
+        0.9780284,
+        0.9742618
+      ],
+      "peak_dBFS": -2.85
+    },
+    {
+      "path": "08_preview/proxies/SH03.mp4",
+      "start": 219,
+      "end": 425,
+      "dimensions": [
+        640,
+        360
+      ],
+      "frames": 207,
+      "distinct": 207,
+      "fps": 24,
+      "seconds": 8.625,
+      "decoded_samples_per_channel": 414000,
+      "source_samples": 414000,
+      "sha256": "de1a2e74bb9e24c3d236639e95eecdc5574e29cdd334d629b2f77af4668c66f5",
+      "audio_correlation_LR": [
+        0.9675023,
+        0.9590662
+      ],
+      "peak_dBFS": -2.75
+    },
+    {
+      "path": "08_preview/proxies/SH04.mp4",
+      "start": 426,
+      "end": 576,
+      "dimensions": [
+        640,
+        360
+      ],
+      "frames": 151,
+      "distinct": 151,
+      "fps": 24,
+      "seconds": 6.291666666666667,
+      "decoded_samples_per_channel": 302000,
+      "source_samples": 302000,
+      "sha256": "a76abb05aa89aca858a5853ddfdbfb2e46b1325d205960932d966ca3b97cc846",
+      "audio_correlation_LR": [
+        0.985695,
+        0.9804199
+      ],
+      "peak_dBFS": -2.42
+    }
+  ],
+  "sample_comparison": "RGB24, display rendering after AgX compared to corresponding H.264 display decode. PSNR in dB and mean absolute error on the 0-255 channel scale.",
+  "source_to_master": [
+    {
+      "frame": 1,
+      "rgb_mae": 1.8997,
+      "rgb_psnr": 39.104,
+      "rgb_mean": 88.98,
+      "rgb_sd": 54.14
+    },
+    {
+      "frame": 54,
+      "rgb_mae": 2.1989,
+      "rgb_psnr": 36.491,
+      "rgb_mean": 98.98,
+      "rgb_sd": 54.09,
+      "pair": "08_preview/comparison/SH01-f0054.png"
+    },
+    {
+      "frame": 108,
+      "rgb_mae": 2.2228,
+      "rgb_psnr": 36.499,
+      "rgb_mean": 97.43,
+      "rgb_sd": 54.42
+    },
+    {
+      "frame": 109,
+      "rgb_mae": 1.7183,
+      "rgb_psnr": 39.618,
+      "rgb_mean": 104.69,
+      "rgb_sd": 66.56
+    },
+    {
+      "frame": 163,
+      "rgb_mae": 2.0812,
+      "rgb_psnr": 37.641,
+      "rgb_mean": 92.43,
+      "rgb_sd": 62.23,
+      "pair": "08_preview/comparison/SH02-f0163.png"
+    },
+    {
+      "frame": 218,
+      "rgb_mae": 2.1155,
+      "rgb_psnr": 37.242,
+      "rgb_mean": 108.62,
+      "rgb_sd": 65.29
+    },
+    {
+      "frame": 219,
+      "rgb_mae": 2.0174,
+      "rgb_psnr": 37.525,
+      "rgb_mean": 115.23,
+      "rgb_sd": 60.77
+    },
+    {
+      "frame": 322,
+      "rgb_mae": 2.2893,
+      "rgb_psnr": 36.15,
+      "rgb_mean": 113.69,
+      "rgb_sd": 61.5,
+      "pair": "08_preview/comparison/SH03-f0322.png"
+    },
+    {
+      "frame": 425,
+      "rgb_mae": 2.2056,
+      "rgb_psnr": 36.805,
+      "rgb_mean": 125.05,
+      "rgb_sd": 58.06
+    },
+    {
+      "frame": 426,
+      "rgb_mae": 2.0293,
+      "rgb_psnr": 37.438,
+      "rgb_mean": 105.0,
+      "rgb_sd": 57.95
+    },
+    {
+      "frame": 501,
+      "rgb_mae": 2.2787,
+      "rgb_psnr": 36.27,
+      "rgb_mean": 117.66,
+      "rgb_sd": 63.03,
+      "pair": "08_preview/comparison/SH04-f0501.png"
+    },
+    {
+      "frame": 576,
+      "rgb_mae": 2.0907,
+      "rgb_psnr": 36.956,
+      "rgb_mean": 125.37,
+      "rgb_sd": 59.75
+    }
+  ],
+  "source_to_trial": [
+    {
+      "frame": 219,
+      "rgb_mae": 2.0987,
+      "rgb_psnr": 37.215,
+      "rgb_mean": 115.23,
+      "rgb_sd": 60.77
+    },
+    {
+      "frame": 227,
+      "rgb_mae": 2.1052,
+      "rgb_psnr": 37.2,
+      "rgb_mean": 115.55,
+      "rgb_sd": 61.02
+    },
+    {
+      "frame": 245,
+      "rgb_mae": 2.2181,
+      "rgb_psnr": 36.571,
+      "rgb_mean": 111.61,
+      "rgb_sd": 59.51
+    },
+    {
+      "frame": 266,
+      "rgb_mae": 2.4313,
+      "rgb_psnr": 35.896,
+      "rgb_mean": 96.79,
+      "rgb_sd": 51.21
+    },
+    {
+      "frame": 275,
+      "rgb_mae": 2.1853,
+      "rgb_psnr": 36.864,
+      "rgb_mean": 93.87,
+      "rgb_sd": 50.15
+    },
+    {
+      "frame": 308,
+      "rgb_mae": 2.3409,
+      "rgb_psnr": 36.01,
+      "rgb_mean": 101.71,
+      "rgb_sd": 54.78
+    },
+    {
+      "frame": 345,
+      "rgb_mae": 2.1426,
+      "rgb_psnr": 36.947,
+      "rgb_mean": 124.46,
+      "rgb_sd": 61.73
+    },
+    {
+      "frame": 366,
+      "rgb_mae": 2.1207,
+      "rgb_psnr": 36.893,
+      "rgb_mean": 122.76,
+      "rgb_sd": 59.89
+    },
+    {
+      "frame": 386,
+      "rgb_mae": 2.1344,
+      "rgb_psnr": 36.887,
+      "rgb_mean": 121.38,
+      "rgb_sd": 58.46
+    },
+    {
+      "frame": 425,
+      "rgb_mae": 2.2388,
+      "rgb_psnr": 36.613,
+      "rgb_mean": 125.05,
+      "rgb_sd": 58.06
+    }
+  ],
+  "summary": {
+    "master_min_rgb_psnr_dB": 36.15,
+    "master_max_rgb_mae": 2.2893,
+    "all_midpoint_pairs_verified": 4,
+    "master_distinct": 576
+  }
+}
